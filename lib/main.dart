@@ -9,7 +9,7 @@ class SlidesApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'WiFi, mDNS & OTA na ESP32',
+      title: 'WiFi, mDNS & OTA na ESP32 ',
       debugShowCheckedModeBanner: false,
       themeMode: ThemeMode.dark,
       darkTheme: ThemeData(
